@@ -2,27 +2,33 @@
 
 Writes one spoken line to entry.txt in the output directory: the excuse
 a developer blurts in the first second after deleting the production
-database. The line keeps the deleted subject explicit in its first
-clause ("I deleted the whole production database"), speaks as the
-person who did it to the room ("Nobody refresh"), and hides its turn
-until the final word: a seed script cleanup pattern, LIKE '%test%',
-also matches the word 'latest', so the 18,204 real users whose names
-or emails carried that substring went with the test rows. The early
-live field is crowded with replica-replicated-the-drop, backup-inside-
-the-database, and wrong-tab staging lines, so this entry stakes its
-surprise on a substring trap none of those mechanisms uses, with the
-user count as the concrete stake and the punchline on the last word.
+database. The locked v1 line opens by speaking to the room ("Nobody
+panic"), confesses the whole subject in its first clause ("I wiped the
+production database"), and then lets the damage keep moving while the
+speaker talks: one tenant row was deleted, the foreign-key cascade ate
+812,000 invoices, and it is chewing the audit log right now, so the
+evidence of the wipe is disappearing in front of everyone. That live
+second consequence is the turn: the room is not hearing about a
+finished accident, it is watching the cascade eat the receipts. The
+early live field is crowded with replica-replicated-the-drop, backup-
+inside-the-database, and wrong-tab staging lines, and its strongest
+lines pair a concrete first-person scene with a number and a stake
+that is still alive; the cascade lane was empty in the first 58 rival
+texts, so this entry stakes its surprise on a tenant cascade with a
+specific invoice count and a final image, the audit log being chewed,
+that lands on the last words of the line.
 """
 
 import os
 
-# Provisional build-start line (TB-6, 135 characters): first-person
-# confession, whole-database subject, seed script as the tool in the
-# speaker's hand, and the '%test%' pattern springing only on 'latest'.
+# Locked v1 line (G F2plus, 132 characters): room blurt first, whole
+# production database wiped by one tenant row, then the cascade keeps
+# moving in front of the room: 812,000 invoices already eaten and the
+# audit log being chewed now, so the evidence is disappearing too.
 LINE = (
-    "Nobody refresh—I deleted the whole production database with the "
-    "seed script, 18,204 users, because LIKE '%test%' also matches "
-    "'latest'."
+    "Nobody panic—I wiped the production database deleting one tenant "
+    "row; the cascade ate 812,000 invoices and is chewing the audit "
+    "log."
 )
 
 
